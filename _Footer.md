@@ -1,1 +1,1 @@
-[Σιτήστας Κωνσταντίνος Κυριάκος](https://github.com/sitistas), [Χαλαντζούκας Φοίβος](https://github.com/fchalantzoukas), 2022
+[Σιτήστας Κωνσταντίνος Κυριάκος](https://github.com/sitistas), [Χαλαντζούκας Φοίβος](https://github.com/fchalantzoukas), Προηγμένες Τεχνικές Προγραμματισμού - 2022
