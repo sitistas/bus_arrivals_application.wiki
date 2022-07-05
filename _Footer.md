@@ -1,4 +1,4 @@
-Οδηγίες εκτέλεσης:
+Οδηγίες εγκατάστασης - εκτέλεσης:
 
 1. Εγκατάσταση του [Docker](https://www.docker.com/get-started/)
 1. `docker pull konsitistas/bus_arrivals_application`
